@@ -1,0 +1,1 @@
+[[/images/body-template.png|Body]]
